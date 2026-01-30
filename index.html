@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Counter</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #d83171;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .cont {
+            text-align: center;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgb(0,0,0,0.1);
+        }
+        #cou {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        /* .buttons {
+            padding: 10px 20px;
+            font-size: 24px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 5px;
+        } */
+        #decrease {
+            background: #e74c3c;
+            color: white;
+        }
+        #increase {
+            background: #e74c3c;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <h1>Conter</h1>
+        <div id="cou">0</div>
+        <div class="buttons">
+            <button class="decrease">-</button>
+            <button class="increase">+</button>
+        </div>
+    </div>
+    <script src="sc.js"></script>
+</body>
+</html>
